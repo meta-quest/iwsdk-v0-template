@@ -21,20 +21,20 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@iwsdk/core": "1.0.1",
-    "three": "npm:super-three@0.181.0"
+    "@iwsdk/core": "1.2.0",
+    "three": "npm:super-three@0.185.0"
   },
   "devDependencies": {
-    "@iwsdk/cli": "1.0.1",
-    "@iwsdk/reference": "1.0.1",
-    "@iwsdk/vite-plugin-dev": "1.0.1",
-    "@meta-quest/metavr": "^1.8.1",
-    "@types/three": "^0.181.0",
+    "@iwsdk/cli": "1.2.0",
+    "@iwsdk/reference": "1.2.0",
+    "@iwsdk/vite-plugin-dev": "1.2.0",
+    "@meta-quest/metavr": "^1.11.0",
+    "@types/three": "^0.185.0",
     "typescript": "^5.5.0",
     "vite": "^7.3.7"
   },
   "overrides": {
-    "sharp": "0.35.4"
+    "sharp": "0.35.5"
   },
   "engines": {
     "node": ">=20.19.0 <21.0.0-0 || >=22.12.0 <23.0.0-0 || >=24.0.0"
